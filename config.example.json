@@ -1,0 +1,21 @@
+{
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8080,
+    "read_timeout": "30s",
+    "write_timeout": "5m"
+  },
+  "gitlab": {
+    "url": "https://gitlab.company.com",
+    "service_token": "${GITLAB_TOKEN}"
+  },
+  "cache": {
+    "lfs_path": "/var/cache/git-cache-proxy/lfs",
+    "max_size_gb": 50,
+    "ttl": "24h"
+  },
+  "mirrors": {
+    "base_path": "/var/cache/git-cache-proxy/mirrors",
+    "sync_interval": "5m"
+  }
+}
